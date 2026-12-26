@@ -1,0 +1,22 @@
+# Python virtuelle Umgebung
+.venv/
+venv/
+env/
+
+# Python Cache-Dateien
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Lokale Umgebungsvariablen und Geheimnisse
+.env
+.env.*
+
+# Test- und Entwicklungsdateien
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Betriebssystem-Dateien
+.DS_Store
+Thumbs.db
